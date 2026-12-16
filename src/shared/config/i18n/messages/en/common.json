@@ -1,0 +1,323 @@
+{
+  "brand": {
+    "tagline": "Parents and professionals in one place",
+    "prototype": "Parentia prototype: information is stored only in this browser."
+  },
+  "nav": {
+    "main": "Main navigation",
+    "footer": "Site sections",
+    "home": "Home",
+    "specialists": "Specialists",
+    "opportunities": "Opportunities",
+    "activities": "Activities",
+    "community": "Community",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Log in",
+    "register": "Sign up",
+    "dashboard": "Dashboard",
+    "openMenu": "Open menu",
+    "menu": "Menu",
+    "toSite": "Back to site",
+    "skip": "Skip to content"
+  },
+  "dashboardNav": {
+    "label": "Dashboard sections",
+    "overview": "Overview",
+    "requests": "My requests",
+    "receivedApplications": "Received applications",
+    "receivedOffers": "Received offers",
+    "myApplications": "My applications",
+    "favorites": "Favorites",
+    "reviews": "Reviews",
+    "family": "Family information",
+    "services": "My services",
+    "browse": "Browse opportunities",
+    "activities": "My activities",
+    "profile": "Profile",
+    "settings": "Settings"
+  },
+  "roles": {
+    "parent": "Parent",
+    "specialist": "Specialist",
+    "switch": "Workspace"
+  },
+  "language": {
+    "label": "Language",
+    "ru": "Russian",
+    "en": "English"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "submit": "Submit",
+    "delete": "Delete",
+    "edit": "Edit",
+    "confirm": "Confirm",
+    "close": "Close",
+    "retry": "Try again",
+    "reset": "Reset",
+    "logout": "Log out",
+    "back": "Back to home",
+    "addFavorite": "Add to favorites",
+    "removeFavorite": "Remove from favorites",
+    "previous": "Back"
+  },
+  "ui": {
+    "loading": "Loading…",
+    "emptyTitle": "Nothing here yet",
+    "errorTitle": "Something went wrong",
+    "search": "Search",
+    "clearSearch": "Clear search",
+    "pagination": "Pagination",
+    "previous": "Previous",
+    "next": "Next",
+    "page": "Page {page}",
+    "notFoundTitle": "Page not found",
+    "notFoundText": "Check the address or return to the home page.",
+    "storageUnavailable": "Your browser blocks local storage, so platform features will not work."
+  },
+  "validation": {
+    "required": "This field is required",
+    "invalid": "Invalid value",
+    "tooLong": "Value is too long",
+    "textTooShort": "Please add a few more details",
+    "email": "Enter a valid email",
+    "phone": "Enter a valid phone number",
+    "passwordMin": "At least 8 characters",
+    "passwordWeak": "Use both letters and numbers",
+    "passwordMismatch": "Passwords do not match",
+    "acceptTerms": "Accept the Terms and Privacy Policy",
+    "selectOne": "Choose at least one option",
+    "number": "Enter a number",
+    "integer": "Enter a whole number",
+    "positive": "Value cannot be negative",
+    "tooLarge": "Value is too large",
+    "date": "Enter a valid date",
+    "rating": "Choose a rating from 1 to 5",
+    "fileTooLarge": "File is too large"
+  },
+  "errors": {
+    "storageUnavailable": "Could not save data in this browser.",
+    "notFound": "Record not found.",
+    "forbidden": "You cannot perform this action.",
+    "invalidData": "Check the entered data.",
+    "emailTaken": "This email is already registered.",
+    "accountNotFound": "No account found in this browser.",
+    "duplicateApplication": "You have already applied to this publication.",
+    "ownPublication": "You cannot apply to your own publication.",
+    "publicationInactive": "This publication is not accepting applications.",
+    "wrongRole": "This requires a different role.",
+    "invalidStatus": "Not available for the current status.",
+    "reviewNotAllowed": "A review is allowed once, after a completed collaboration.",
+    "ownFavorite": "You cannot favorite your own item."
+  },
+  "enums": {
+    "category": {
+      "childcare": "Childcare",
+      "education": "Education",
+      "development": "Development"
+    },
+    "specialization": {
+      "nanny": "Nanny",
+      "tutor": "Tutor",
+      "preschool-teacher": "Preschool teacher",
+      "speech-therapist": "Speech therapist",
+      "child-psychologist": "Child psychologist",
+      "music-teacher": "Music teacher",
+      "art-teacher": "Art teacher",
+      "sports-coach": "Sports coach"
+    },
+    "ageGroup": {
+      "0-1": "Under 1",
+      "1-3": "1–3 years",
+      "3-6": "3–6 years",
+      "6-10": "6–10 years",
+      "10-14": "10–14 years",
+      "14-18": "14–18 years"
+    },
+    "workFormat": {
+      "in-person": "In person",
+      "online": "Online",
+      "hybrid": "Hybrid"
+    },
+    "schedule": {
+      "weekday-mornings": "Weekday mornings",
+      "weekday-afternoons": "Weekday afternoons",
+      "weekday-evenings": "Weekday evenings",
+      "weekends": "Weekends"
+    },
+    "priceUnit": {
+      "hour": "per hour",
+      "session": "per session",
+      "day": "per day",
+      "month": "per month"
+    },
+    "spokenLanguage": {
+      "ru": "Russian",
+      "tg": "Tajik",
+      "en": "English",
+      "uz": "Uzbek"
+    },
+    "educationLevel": {
+      "vocational": "Vocational",
+      "bachelor": "Bachelor",
+      "master": "Master",
+      "doctorate": "Doctorate"
+    },
+    "contactMethod": {
+      "phone": "Phone",
+      "email": "Email"
+    },
+    "publicationStatus": {
+      "active": "Active",
+      "paused": "Paused",
+      "closed": "Closed"
+    },
+    "applicationStatus": {
+      "pending": "Pending",
+      "accepted": "Accepted",
+      "rejected": "Rejected",
+      "withdrawn": "Withdrawn"
+    },
+    "collaborationStatus": {
+      "in-progress": "In progress",
+      "completed": "Completed"
+    },
+    "activityCategory": {
+      "festival": "Festival",
+      "fair": "Fair",
+      "workshop": "Workshop",
+      "training": "Training",
+      "seminar": "Seminar",
+      "meeting": "Meeting",
+      "educational": "Educational event"
+    },
+    "registrationStatus": {
+      "registered": "Registered",
+      "cancelled": "Cancelled"
+    },
+    "communityCategory": {
+      "parenting": "Parenting",
+      "learning": "Learning",
+      "health": "Health",
+      "professional": "Professional"
+    }
+  },
+  "notifications": {
+    "title": "Notifications",
+    "open": "Notifications, {count} unread",
+    "empty": "No notifications",
+    "markAll": "Mark all as read",
+    "demo": "Events are stored locally in this browser.",
+    "types": {
+      "applicationReceived": "New application",
+      "applicationAccepted": "Your application was accepted",
+      "applicationRejected": "Your application was rejected",
+      "applicationWithdrawn": "An application was withdrawn",
+      "collaborationCompleted": "Collaboration completed",
+      "reviewReceived": "New review",
+      "welcome": "Welcome to Parentia"
+    }
+  },
+  "demoAuth": {
+    "title": "Quick sign-in",
+    "text": "Choose a ready-made local account for quick sign-in.",
+    "signInAs": "Sign in as {name}",
+    "reset": "Reset browser data",
+    "resetTitle": "Reset all data?",
+    "resetText": "All changes made in this browser will be deleted.",
+    "signedIn": "Quick sign-in successful."
+  },
+  "placeholder": {
+    "text": "This section is being prepared."
+  },
+  "uiKit": {
+    "intro": "Shared components for all contributors.",
+    "buttons": "Buttons",
+    "primary": "Primary",
+    "secondary": "Secondary",
+    "ghost": "Ghost",
+    "danger": "Danger",
+    "disabled": "Disabled",
+    "fields": "Form controls",
+    "sample": "Example",
+    "options": "Selection controls",
+    "display": "Display",
+    "overlays": "Overlays",
+    "openModal": "Open modal",
+    "openDrawer": "Open drawer",
+    "openMenu": "Open menu",
+    "tabOne": "First tab",
+    "tabTwo": "Second tab",
+    "states": "States",
+    "formTitle": "Form pattern: React Hook Form + Zod",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "formOk": "Validation passed. This example does not save data."
+  },
+  "titles": {
+    "home": "Home",
+    "specialists": "Specialists",
+    "specialist": "Specialist profile",
+    "opportunities": "Opportunities",
+    "opportunity": "Opportunity",
+    "activities": "Activities",
+    "activity": "Activity",
+    "community": "Community",
+    "communityGroup": "Group",
+    "discussion": "Discussion",
+    "about": "About",
+    "contact": "Contact",
+    "login": "Log in",
+    "register": "Sign up",
+    "onboardingParent": "Parent onboarding",
+    "onboardingSpecialist": "Specialist onboarding",
+    "uiKit": "UI Kit",
+    "overview": "Overview",
+    "requests": "My requests",
+    "requestCreate": "New request",
+    "applications": "My applications",
+    "application": "Application",
+    "received": "Received",
+    "favorites": "Favorites",
+    "reviews": "Reviews",
+    "family": "Family information",
+    "services": "My services",
+    "serviceCreate": "New service",
+    "browseOpportunities": "Browse opportunities",
+    "myActivities": "My activities",
+    "profile": "Profile",
+    "settings": "Settings",
+    "settingsProfile": "Profile settings",
+    "settingsPrivacy": "Privacy",
+    "settingsNotifications": "Notification settings"
+  },
+  "auth": {
+    "eyebrow": "Care starts with trust",
+    "registerTitle": "Create your account",
+    "registerIntro": "Add your details to join the Parentia community.",
+    "loginTitle": "Welcome back",
+    "loginIntro": "Sign in to continue with Parentia.",
+    "fullName": "Full name",
+    "email": "Email address",
+    "phone": "Phone",
+    "roles": "How will you use Parentia?",
+    "rolesHint": "You can select both roles.",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "terms": "I agree to the Terms of Use and Privacy Policy.",
+    "registerAction": "Create account",
+    "loginAction": "Log in",
+    "submitting": "Working…",
+    "haveAccount": "Already have an account?",
+    "noAccount": "New to Parentia?",
+    "localNotice": "This is a prototype: accounts and data are stored locally. Passwords are not stored or verified by a server.",
+    "registered": "Your account has been created. Welcome to Parentia!",
+    "loggedIn": "You are now signed in.",
+    "accountNotFound": "No account with this email was found in this browser.",
+    "loginFailed": "Could not sign in. Check your details and try again."
+  }
+}

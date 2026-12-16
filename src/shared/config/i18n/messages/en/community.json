@@ -1,0 +1,145 @@
+{
+  "activities": {
+    "title": "Activities",
+    "search": "Search activities",
+    "category": "Category",
+    "format": "Format",
+    "city": "City",
+    "from": "Date from",
+    "sort": "Sort",
+    "upcoming": "Upcoming first",
+    "published": "Newest first",
+    "reset": "Reset",
+    "count": "Results: {count}",
+    "empty": "Nothing found",
+    "notFound": "Activity not found",
+    "back": "All activities",
+    "starts": "Starts",
+    "ends": "Ends",
+    "venue": "Venue",
+    "organizer": "Organizer",
+    "capacity": "Capacity",
+    "left": "Places left",
+    "status": "Registration",
+    "price": "Price",
+    "free": "Free",
+    "demo": "Your registration is stored locally in this browser; tickets are not issued.",
+    "registered": "You are registered",
+    "closed": "Registration closed",
+    "login": "Log in to register",
+    "cancel": "Cancel registration",
+    "full": "Fully booked",
+    "register": "Register",
+    "mine": "My activities",
+    "noneMine": "You have not registered for anything yet",
+    "upcomingList": "Upcoming",
+    "pastList": "Past",
+    "state": {
+      "open": "Places available",
+      "full": "Fully booked",
+      "closed": "Closed"
+    },
+    "cancelled": "Your registration has been cancelled."
+  },
+  "communityPosts": {
+    "heading": "Community",
+    "intro": "A place where parents and specialists share experience and ask questions. Please do not post children’s personal details.",
+    "groups": "Thematic groups",
+    "recent": "Recent discussions",
+    "search": "Search discussions",
+    "category": "All categories",
+    "create": "Start a discussion",
+    "close": "Cancel",
+    "login": "Log in to start a discussion",
+    "group": "Group",
+    "choose": "Choose a group",
+    "title": "Title",
+    "body": "Text",
+    "publish": "Publish",
+    "save": "Save",
+    "created": "Discussion published.",
+    "saved": "Changes saved.",
+    "view": "Open",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "The discussion and all its comments will be permanently deleted.",
+    "empty": "No discussions found",
+    "all": "All of the community",
+    "noGroup": "Group not found",
+    "noDiscussion": "Discussion not found",
+    "parent": "parent",
+    "specialist": "specialist",
+    "formerMember": "Former member",
+    "count": "Discussions: {count}",
+    "comments": "Comments: {count}"
+  },
+  "comments": {
+    "heading": "Comments: {count}",
+    "text": "Your comment",
+    "send": "Send",
+    "reply": "Reply",
+    "edit": "Edit",
+    "delete": "Delete",
+    "confirm": "Delete this comment? This cannot be undone.",
+    "login": "Log in to comment",
+    "empty": "No comments yet",
+    "saved": "Comment saved."
+  },
+  "aboutPage": {
+    "heading": "About Parentia",
+    "intro": "Parentia helps parents and child-care specialists find each other and talk.",
+    "prototype": "Parentia is a platform prototype. Profiles and records are stored locally in this browser.",
+    "mission": {
+      "title": "Our mission",
+      "text": "To make finding support for a family calm and understandable."
+    },
+    "purpose": {
+      "title": "What the platform is for",
+      "text": "To bring a specialist catalog, family requests, activities and a community into one place."
+    },
+    "audience": {
+      "title": "Who it is for",
+      "text": "Parents, guardians and specialists: teachers, nannies, tutors and others."
+    },
+    "how": "How it works",
+    "steps": {
+      "1": "Register and fill in a parent or specialist profile.",
+      "2": "Find a specialist or service, publish a request or respond to one.",
+      "3": "Join activities and community discussions."
+    },
+    "values": "Our values",
+    "respect": {
+      "title": "Respect",
+      "text": "Every family and specialist deserves a kind tone."
+    },
+    "privacy": {
+      "title": "Privacy",
+      "text": "Phone and email are shown only if the user chooses."
+    },
+    "clarity": {
+      "title": "Clarity",
+      "text": "Honest information without promises we cannot keep."
+    },
+    "parents": {
+      "title": "For parents",
+      "text": "Compare profiles, save favourites, describe what you need and share experience.",
+      "cta": "Find a specialist"
+    },
+    "specialists": {
+      "title": "For specialists",
+      "text": "Describe your experience, offer services and respond to family requests.",
+      "cta": "Create a profile"
+    }
+  },
+  "contactPage": {
+    "invalid": "Please check the form fields and correct the highlighted errors.",
+    "heading": "Contact us",
+    "intro": "Leave a question or suggestion. Your message will be stored locally in this browser.",
+    "name": "Name",
+    "email": "Email",
+    "subject": "Subject",
+    "message": "Message",
+    "submit": "Save message",
+    "success": "Your message is saved in this browser. No email was sent."
+  }
+}

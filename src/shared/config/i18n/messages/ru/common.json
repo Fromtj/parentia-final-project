@@ -1,0 +1,323 @@
+{
+  "brand": {
+    "tagline": "Родители и специалисты — в одном пространстве",
+    "prototype": "Прототип Parentia: данные хранятся только в этом браузере."
+  },
+  "nav": {
+    "main": "Основное меню",
+    "footer": "Разделы сайта",
+    "home": "Главная",
+    "specialists": "Специалисты",
+    "opportunities": "Запросы",
+    "activities": "Мероприятия",
+    "community": "Сообщество",
+    "about": "О нас",
+    "contact": "Контакты",
+    "login": "Войти",
+    "register": "Регистрация",
+    "dashboard": "Личный кабинет",
+    "openMenu": "Открыть меню",
+    "menu": "Меню",
+    "toSite": "На сайт",
+    "skip": "Перейти к содержимому"
+  },
+  "dashboardNav": {
+    "label": "Разделы кабинета",
+    "overview": "Обзор",
+    "requests": "Мои запросы",
+    "receivedApplications": "Полученные отклики",
+    "receivedOffers": "Полученные предложения",
+    "myApplications": "Мои заявки",
+    "favorites": "Избранное",
+    "reviews": "Отзывы",
+    "family": "О семье",
+    "services": "Мои услуги",
+    "browse": "Поиск запросов",
+    "activities": "Мои мероприятия",
+    "profile": "Профиль",
+    "settings": "Настройки"
+  },
+  "roles": {
+    "parent": "Родитель",
+    "specialist": "Специалист",
+    "switch": "Рабочее пространство"
+  },
+  "language": {
+    "label": "Язык",
+    "ru": "Русский",
+    "en": "Английский"
+  },
+  "actions": {
+    "save": "Сохранить",
+    "cancel": "Отмена",
+    "submit": "Отправить",
+    "delete": "Удалить",
+    "edit": "Редактировать",
+    "confirm": "Подтвердить",
+    "close": "Закрыть",
+    "retry": "Повторить",
+    "reset": "Сбросить",
+    "logout": "Выйти",
+    "back": "На главную",
+    "addFavorite": "Добавить в избранное",
+    "removeFavorite": "Убрать из избранного",
+    "previous": "Назад"
+  },
+  "ui": {
+    "loading": "Загрузка…",
+    "emptyTitle": "Пока ничего нет",
+    "errorTitle": "Что-то пошло не так",
+    "search": "Поиск",
+    "clearSearch": "Очистить поиск",
+    "pagination": "Страницы",
+    "previous": "Назад",
+    "next": "Вперёд",
+    "page": "Страница {page}",
+    "notFoundTitle": "Страница не найдена",
+    "notFoundText": "Проверьте адрес или вернитесь на главную.",
+    "storageUnavailable": "Ваш браузер блокирует локальное хранилище, поэтому функции платформы будут недоступны."
+  },
+  "validation": {
+    "required": "Обязательное поле",
+    "invalid": "Некорректное значение",
+    "tooLong": "Слишком длинное значение",
+    "textTooShort": "Напишите чуть подробнее",
+    "email": "Введите корректный email",
+    "phone": "Введите корректный номер телефона",
+    "passwordMin": "Не менее 8 символов",
+    "passwordWeak": "Нужны и буквы, и цифры",
+    "passwordMismatch": "Пароли не совпадают",
+    "acceptTerms": "Необходимо принять условия и политику конфиденциальности",
+    "selectOne": "Выберите хотя бы один вариант",
+    "number": "Введите число",
+    "integer": "Введите целое число",
+    "positive": "Значение не может быть отрицательным",
+    "tooLarge": "Слишком большое значение",
+    "date": "Укажите корректную дату",
+    "rating": "Поставьте оценку от 1 до 5",
+    "fileTooLarge": "Файл слишком большой"
+  },
+  "errors": {
+    "storageUnavailable": "Не удалось сохранить данные в браузере.",
+    "notFound": "Запись не найдена.",
+    "forbidden": "Это действие вам недоступно.",
+    "invalidData": "Проверьте введённые данные.",
+    "emailTaken": "Этот email уже зарегистрирован.",
+    "accountNotFound": "Аккаунт не найден в этом браузере.",
+    "duplicateApplication": "Вы уже отправляли заявку на эту публикацию.",
+    "ownPublication": "Нельзя откликнуться на собственную публикацию.",
+    "publicationInactive": "Публикация не принимает заявки.",
+    "wrongRole": "Для этого нужна другая роль.",
+    "invalidStatus": "Действие недоступно для текущего статуса.",
+    "reviewNotAllowed": "Отзыв можно оставить только после завершённого сотрудничества, один раз.",
+    "ownFavorite": "Нельзя добавить в избранное своё."
+  },
+  "enums": {
+    "category": {
+      "childcare": "Уход за детьми",
+      "education": "Образование",
+      "development": "Развитие"
+    },
+    "specialization": {
+      "nanny": "Няня",
+      "tutor": "Репетитор",
+      "preschool-teacher": "Педагог дошкольников",
+      "speech-therapist": "Логопед",
+      "child-psychologist": "Детский психолог",
+      "music-teacher": "Преподаватель музыки",
+      "art-teacher": "Преподаватель рисования",
+      "sports-coach": "Тренер"
+    },
+    "ageGroup": {
+      "0-1": "До 1 года",
+      "1-3": "1–3 года",
+      "3-6": "3–6 лет",
+      "6-10": "6–10 лет",
+      "10-14": "10–14 лет",
+      "14-18": "14–18 лет"
+    },
+    "workFormat": {
+      "in-person": "Очно",
+      "online": "Онлайн",
+      "hybrid": "Смешанный"
+    },
+    "schedule": {
+      "weekday-mornings": "Будни, утро",
+      "weekday-afternoons": "Будни, день",
+      "weekday-evenings": "Будни, вечер",
+      "weekends": "Выходные"
+    },
+    "priceUnit": {
+      "hour": "за час",
+      "session": "за занятие",
+      "day": "за день",
+      "month": "в месяц"
+    },
+    "spokenLanguage": {
+      "ru": "Русский",
+      "tg": "Таджикский",
+      "en": "Английский",
+      "uz": "Узбекский"
+    },
+    "educationLevel": {
+      "vocational": "Среднее профессиональное",
+      "bachelor": "Бакалавр",
+      "master": "Магистр",
+      "doctorate": "Учёная степень"
+    },
+    "contactMethod": {
+      "phone": "Телефон",
+      "email": "Email"
+    },
+    "publicationStatus": {
+      "active": "Активна",
+      "paused": "Приостановлена",
+      "closed": "Закрыта"
+    },
+    "applicationStatus": {
+      "pending": "Ожидает",
+      "accepted": "Принята",
+      "rejected": "Отклонена",
+      "withdrawn": "Отозвана"
+    },
+    "collaborationStatus": {
+      "in-progress": "Идёт сотрудничество",
+      "completed": "Завершено"
+    },
+    "activityCategory": {
+      "festival": "Фестиваль",
+      "fair": "Ярмарка",
+      "workshop": "Мастер-класс",
+      "training": "Тренинг",
+      "seminar": "Семинар",
+      "meeting": "Встреча",
+      "educational": "Образовательное событие"
+    },
+    "registrationStatus": {
+      "registered": "Вы записаны",
+      "cancelled": "Запись отменена"
+    },
+    "communityCategory": {
+      "parenting": "Воспитание",
+      "learning": "Обучение",
+      "health": "Здоровье",
+      "professional": "Профессиональное"
+    }
+  },
+  "notifications": {
+    "title": "Уведомления",
+    "open": "Уведомления, непрочитанных: {count}",
+    "empty": "Новых уведомлений нет",
+    "markAll": "Прочитать все",
+    "demo": "События сохраняются локально в этом браузере.",
+    "types": {
+      "applicationReceived": "Новая заявка",
+      "applicationAccepted": "Ваша заявка принята",
+      "applicationRejected": "Ваша заявка отклонена",
+      "applicationWithdrawn": "Заявка отозвана",
+      "collaborationCompleted": "Сотрудничество завершено",
+      "reviewReceived": "Новый отзыв",
+      "welcome": "Добро пожаловать в Parentia"
+    }
+  },
+  "demoAuth": {
+    "title": "Быстрый вход",
+    "text": "Выберите готовый локальный аккаунт для быстрого входа.",
+    "signInAs": "Войти как {name}",
+    "reset": "Сбросить данные браузера",
+    "resetTitle": "Сбросить все данные?",
+    "resetText": "Все изменения в этом браузере будут удалены.",
+    "signedIn": "Выполнен быстрый вход."
+  },
+  "placeholder": {
+    "text": "Этот раздел пока готовится."
+  },
+  "uiKit": {
+    "intro": "Общие компоненты для всех разработчиков.",
+    "buttons": "Кнопки",
+    "primary": "Основная",
+    "secondary": "Вторичная",
+    "ghost": "Прозрачная",
+    "danger": "Опасное действие",
+    "disabled": "Недоступна",
+    "fields": "Поля формы",
+    "sample": "Пример",
+    "options": "Переключатели",
+    "display": "Отображение",
+    "overlays": "Окна и меню",
+    "openModal": "Открыть окно",
+    "openDrawer": "Открыть панель",
+    "openMenu": "Открыть список",
+    "tabOne": "Первая вкладка",
+    "tabTwo": "Вторая вкладка",
+    "states": "Состояния",
+    "formTitle": "Пример формы: React Hook Form + Zod",
+    "name": "Имя",
+    "email": "Email",
+    "subject": "Тема",
+    "message": "Сообщение",
+    "formOk": "Проверка пройдена. В этом примере данные не сохраняются."
+  },
+  "titles": {
+    "home": "Главная",
+    "specialists": "Специалисты",
+    "specialist": "Профиль специалиста",
+    "opportunities": "Запросы",
+    "opportunity": "Запрос",
+    "activities": "Мероприятия",
+    "activity": "Мероприятие",
+    "community": "Сообщество",
+    "communityGroup": "Группа",
+    "discussion": "Обсуждение",
+    "about": "О нас",
+    "contact": "Контакты",
+    "login": "Вход",
+    "register": "Регистрация",
+    "onboardingParent": "Анкета родителя",
+    "onboardingSpecialist": "Анкета специалиста",
+    "uiKit": "UI Kit",
+    "overview": "Обзор",
+    "requests": "Мои запросы",
+    "requestCreate": "Новый запрос",
+    "applications": "Мои заявки",
+    "application": "Заявка",
+    "received": "Полученные",
+    "favorites": "Избранное",
+    "reviews": "Отзывы",
+    "family": "Информация о семье",
+    "services": "Мои услуги",
+    "serviceCreate": "Новая услуга",
+    "browseOpportunities": "Поиск запросов",
+    "myActivities": "Мои мероприятия",
+    "profile": "Профиль",
+    "settings": "Настройки",
+    "settingsProfile": "Настройки профиля",
+    "settingsPrivacy": "Приватность",
+    "settingsNotifications": "Настройки уведомлений"
+  },
+  "auth": {
+    "eyebrow": "Забота начинается с доверия",
+    "registerTitle": "Создать аккаунт",
+    "registerIntro": "Заполните данные, чтобы присоединиться к Parentia.",
+    "loginTitle": "С возвращением",
+    "loginIntro": "Войдите, чтобы продолжить работу с Parentia.",
+    "fullName": "Полное имя",
+    "email": "Электронная почта",
+    "phone": "Телефон",
+    "roles": "Как вы планируете пользоваться Parentia?",
+    "rolesHint": "Можно выбрать обе роли.",
+    "password": "Пароль",
+    "confirmPassword": "Повторите пароль",
+    "terms": "Я принимаю условия использования и политику конфиденциальности.",
+    "registerAction": "Создать аккаунт",
+    "loginAction": "Войти",
+    "submitting": "Обработка…",
+    "haveAccount": "Уже есть аккаунт?",
+    "noAccount": "Впервые на Parentia?",
+    "localNotice": "Это прототип: аккаунты и данные хранятся локально. Пароль не сохраняется и не проверяется сервером.",
+    "registered": "Аккаунт создан. Добро пожаловать в Parentia!",
+    "loggedIn": "Вы успешно вошли.",
+    "accountNotFound": "Аккаунт с таким email не найден в этом браузере.",
+    "loginFailed": "Не удалось выполнить вход. Проверьте данные и повторите попытку."
+  }
+}
