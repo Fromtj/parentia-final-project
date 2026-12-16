@@ -13,7 +13,7 @@ import { Button } from '@/shared/ui';
 export function DashboardHeader({ onOpenMenu, notifications }: { onOpenMenu: () => void; notifications: ReactNode }) {
   const t = useTranslations('nav');
   return (
-    <header className="border-line bg-surface sticky top-0 z-20 flex min-h-16 flex-wrap items-center gap-2 border-b px-4 py-2">
+    <header className="border-line bg-surface sticky top-0 z-20 flex min-h-16 flex-wrap items-center gap-2 border-b px-4 py-2 ml-[-50px] mb-[20px] max-sm:ml-[0px] max-sm:mb-[0px]">
       <Button variant="ghost" size="sm" className="lg:hidden" aria-label={t('openMenu')} onClick={onOpenMenu}>
         <Menu aria-hidden className="size-5" />
       </Button>

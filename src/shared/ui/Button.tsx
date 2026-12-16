@@ -12,9 +12,9 @@ const variants: Record<ButtonVariant, string> = {
 };
 
 const sizes: Record<ButtonSize, string> = {
-  sm: 'min-h-9 px-3 text-sm',
-  md: 'min-h-11 px-5 text-sm',
-  lg: 'min-h-12 px-7 text-base',
+  sm: 'min-h-9 px-3 text-sm max-w-[300px]',
+  md: 'min-h-11 px-5 text-sm max-w-[300px]',
+  lg: 'min-h-12 px-7 text-base max-w-[300px]',
 };
 
 /** Use for links styled as buttons: <Link className={buttonClasses()} /> */
